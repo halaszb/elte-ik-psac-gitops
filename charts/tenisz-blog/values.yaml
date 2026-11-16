@@ -1,0 +1,11 @@
+database:
+  image: mysql:8.4
+  name: wordpress
+  user: wordpress
+  existingSecret: blog-db
+  storage: 2Gi
+
+wordpress:
+  enabled: false
+  image: wordpress:php8.3-apache
+  storage: 1Gi
