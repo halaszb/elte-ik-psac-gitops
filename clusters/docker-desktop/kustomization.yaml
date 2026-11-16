@@ -4,3 +4,4 @@ resources:
   - flux-system
   - wordpress.yaml
   - n8n.yaml
+  - monitoring.yaml
